@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+raw-results/*
+!raw-results/README.md
+!raw-results/run-manifest-template.json
+figures/*
+!figures/README.md
+sources/*.pdf

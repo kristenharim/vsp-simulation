@@ -1,0 +1,36 @@
+# Transcribed from Lisa's outline Table 1. Values are not simulation results.
+[design]
+factors = 3
+n_max = 250
+p_max = 50000
+n_main = 63
+p_grid = [100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000]
+paths_full = 1000
+trading_days_per_year = 252
+n_optional = [21, 125, 250]
+
+[loadings]
+column_means = [1.0, 0.0, 0.0]
+column_variances = [0.25, 1.0, 1.0]
+fixed_across_paths = true
+
+[returns]
+factor_df = 6
+factor_annual_volatilities = [0.16, 0.08, 0.06]
+specific_df = 5
+specific_annual_volatility = 0.40
+unit_variance_rescaling = true
+independent_factors = true
+
+[randomness]
+# Setup conventions, not prescribed numerical seeds from the paper.
+loading_seed = 20261115
+paths_seed = 20261116
+generator = "PCG64"
+path_stream_policy = "SeedSequence spawn by path index; implement and document before experiments"
+
+[extension]
+gamma_grid = [0.0, 0.25, 0.5, 0.75, 1.0]
+gamma_stress = 1.5
+rho_grid = [0.0, 0.5, 1.0]
+common_random_numbers = true
