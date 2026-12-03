@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and record the Git commit used."
+title: "Time-Varying Specific Variance and PCA Error"
+type: software
+authors:
+  - family-names: Ho
+    given-names: Kristen
+license: MIT
